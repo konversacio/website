@@ -23,8 +23,8 @@ GitHub Pages via `.github/workflows/pages.yml` on every push to `main`. One-time
 Source: **GitHub Actions**.
 
 **OPEN:** the domain (konversacio.org). Once it points here: set it as custom domain, **Enforce HTTPS**, and add
-`canonical`, `og:url` and an absolute `og:image` to `index.html` and `Canonical:` to `.well-known/security.txt`. Until
-then, `404.html` uses root paths that only resolve under a custom domain.
+`canonical`, `og:url` and an absolute `og:image` to `index.html` and `Canonical:` to `.well-known/security.txt`.
+`404.html` works in both places: it takes `/website/` as its base on github.io, the root everywhere else.
 
 ## Licence
 
